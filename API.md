@@ -1,0 +1,1 @@
+TODO show usage and example implementation ob abstract JUnit or TestNG classes
