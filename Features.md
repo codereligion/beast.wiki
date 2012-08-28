@@ -1,14 +1,14 @@
 TODO give more details and show examples
 
-# Tests
-## toString
+## Tests
+### toString
 * check if the toString method is implemented
 * integrity check to see if all properties which have not be excluded are contained in the toString result
 * check if property exclude is necessary (e.g. property is excluded, but actually handled in the equals method)
 * null check to see if all properties which have not be excluded are handled in a null-safe way
 * format check to see if the toString result is matching a given pattern
 
-## equals
+### equals
 * check if the equals method is implemented
 * integrity check to see if all properties which have not be excluded are contained in the equals implementation
 * check if property exclude is necessary (e.g. property is excluded, but actually handled in the equals method)
@@ -19,7 +19,7 @@ TODO give more details and show examples
  * is equal to it self
  * is symmetric to it self for every changed property
 
-## hashCode
+### hashCode
 * check if the hashCode method is implemented
 * integrity check to see if all properties which have not be excluded are contained in the hashCode implementation
 * check if property exclude is necessary (e.g. property is excluded, but actually handled in the hashCode method)
