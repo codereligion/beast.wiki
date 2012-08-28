@@ -1,0 +1,1 @@
+TODO provide dependency snippets for mvn, grandle, ivy and buildr
