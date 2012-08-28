@@ -21,23 +21,29 @@ Example:
         private Set<Integer> bar;
     ...
     }
-    ...
-    final Set<Integer> default = Sets.newHashSet(0);
-    final Set<Integer> dirty = Sets.newHashSet(1);
+
+    class Test {
+
+        @Test
+        public void test() {
+            final Set<Integer> default = Sets.newHashSet(0);
+            final Set<Integer> dirty = Sets.newHashSet(1);
     
-    // this will not work
-    final InstanceProvider<Set<Integer> instanceProvider = new InstanceProvider(default, dirty);
+            // this will not work
+            final InstanceProvider<Set<Integer> instanceProvider = new InstanceProvider(default, dirty);
     
-    // this will work
-    final InstanceProvider<Set<Integer> instanceProvider = new InstanceProvider(default, dirty, Set.class);
+            // this will work
+            final InstanceProvider<Set<Integer> instanceProvider = new InstanceProvider(default, dirty, Set.class);
     
-    ...
-    final EqualsIntegrityTestBuilder builder = new EqualsIntegrityTestBuilder();
-    builder.addInstanceProvider(instanceProvider);
+            ...
+            final EqualsIntegrityTestBuilder builder = new EqualsIntegrityTestBuilder();
+            builder.addInstanceProvider(instanceProvider);
     
-    final EqualsIntegrityTest test = builder.create();
-    test.run();
-    ...`
+            final EqualsIntegrityTest test = builder.create();
+            test.run();
+            ...`
+        }
+    }
 
 ### How can I add multiple InstanceProviders of the same class to be used for different properties?
 Per default there is only one InstanceProvider for each type, however to can specify that an InstanceProvider can be used for a specific property by providing its name in the constructor of the InstanceProvider.
