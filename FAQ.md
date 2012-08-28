@@ -5,8 +5,8 @@ The HashCodeIntegrityTester can lead to false positives if the hashCode implemen
 In order to answer that question you need to understand the way the Beast is working. Basically it uses public setters of the class under test to mutate its inner state and compare the result of the method under test (e.g. equals) for each changed property to the result of a un-mutated reference object which is considered to be set with default values. So if you want to test a class which is actually not mutable from outside like java.lang.String we have no way to set the data.
 
 Immutable objects are usually created by passing all necessary data to the constructor. The current implementation of the Beast does only support testing of java classes which do provide a default constructor (with no parameters), which by the way is part of the java beans convention.
-What can I do, if my class under test is having properties of which the classes do not provide a default constructor?
 
+### What can I do, if my class under test is having properties of which the classes do not provide a default constructor?
 The instantiation of classes without a default constructor is currently not supported by the Beast. We recommend to use the InstanceProvider API to pass a custom defined “dirty” and “default” object to the test builder.
 
 ### What can I do, if my class under test is having properties of which the types are final classes?
