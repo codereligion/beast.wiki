@@ -17,7 +17,7 @@ A common reason may be that you provided a custom InstanceProvider for class of 
 
 Example:
 
- class Foo {
+` class Foo {
   private Set<Integer> bar;
  ...
  }
@@ -37,7 +37,7 @@ Example:
 
  final EqualsIntegrityTest test = builder.create();
  test.run();
- ...
+ ...`
 
 ### How can I add multiple InstanceProviders of the same class to be used for different properties?
 Per default there is only one InstanceProvider for each type, however to can specify that an InstanceProvider can be used for a specific property by providing its name in the constructor of the InstanceProvider.
