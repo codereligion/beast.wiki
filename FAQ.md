@@ -21,7 +21,7 @@ Example:
         private Set<Integer> bar;
         ...
     }  
-  
+ 
     class Test {
 
         @Test
