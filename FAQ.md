@@ -19,9 +19,9 @@ Example:
 
     class Foo {
         private Set<Integer> bar;
-    ...
-    }
-
+        ...
+    }  
+  
     class Test {
 
         @Test
@@ -41,7 +41,7 @@ Example:
     
             final EqualsIntegrityTest test = builder.create();
             test.run();
-            ...`
+            ...
         }
     }
 
