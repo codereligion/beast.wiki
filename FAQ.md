@@ -17,8 +17,8 @@ A common reason may be that you provided a custom InstanceProvider for class of 
 
 Example:
 
-` class Foo {
-  private Set<Integer> bar;
+    class Foo {
+        private Set<Integer> bar;
  ...
  }
  ...
