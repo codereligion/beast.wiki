@@ -4,7 +4,7 @@ TODO give more details and show examples
 ### toString
 * check if the toString method is implemented
 * integrity check to see if all properties which have not been excluded are contained in the toString result
-* check if property exclude is necessary (e.g. property is excluded, but actually handled in the equals method)
+* check if property exclude is necessary (e.g. property is excluded, but actually handled in the toString method)
 * null check to see if all properties which have not be excluded are handled in a null-safe way
 * format check to see if the toString result is matching a given pattern
 
