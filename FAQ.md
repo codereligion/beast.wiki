@@ -56,3 +56,6 @@ The main reason behind the development of the Beast was to have an utility which
 
 ### Why are only public settable properties detectable by the tests?
 TODO
+
+### How can I test objects which contain arrays?
+TODO
