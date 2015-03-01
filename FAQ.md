@@ -13,7 +13,7 @@ The instantiation of classes without a default constructor is currently not supp
 The instantiation of test objects for properties of which the classes are final is not possible. Use the InstanceProvider API to pass a custom defined “dirty” and “default” object to the test builder. By the way, the Beast uses default InstanceProviders for properties of types `Byte`, `Boolean`, `Character`, `Short`, `Integer`, `Long`, `Float`, `Double`, `Object` and `String`, all of which can be overridden by adding custom InstanceProviders to the test builder.
 
 ### Why is my custom InstanceProvider not used?
-A common reason may be that you provided a custom InstanceProvider for class of a property, which is actually not the exact type of a property, but a super-class. Try using the InstanceProvider constructor which offers a third parameter named instanceClass to specify the interface or abstract class you what this InstanceProvider to be used for. If you do not specify the instanceClass explicitly the Beast will use the actual class of the dirty/default object.
+A common reason may be that you provided a custom InstanceProvider for class of a property, which is actually not the exact type of a property, but a super-class. Try using the InstanceProvider constructor which offers a third parameter named ```instanceClass``` to specify the interface or abstract class you want this InstanceProvider to be used for. If you do not specify the instanceClass explicitly the Beast will use the actual class of the dirty/default object.
 
 Example:
 
